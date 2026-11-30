@@ -95,6 +95,7 @@
   background-color: #0b0e1b;
   color: #ffffff;
   padding: 80px 40px;
+  padding-top: 0;
 }
 .container {
   max-width: 1700px;
@@ -205,7 +206,7 @@
 }
 
 @media (max-width: 768px) {
-  .why-lumenix { padding: 50px 20px; }
+  .why-lumenix { padding: 50px 20px; padding-top: 10px;}
 
   .section-header { margin-bottom: 32px; }
   .top-en { font-size: 13px; }

@@ -4,8 +4,8 @@
       <div class="logo-wrap">
         <div class="logo-icon"></div>
         <div class="logo-text">
-          <div class="en">FineStar</div>
-          <div class="cn">梵星科技</div>
+          <div class="en">FX</div>
+          <div class="cn">FX科技</div>
         </div>
       </div>
 

@@ -6,12 +6,12 @@
         <div class="logo-wrap">
           <div class="logo-icon"></div>
           <div class="logo-text">
-            <div class="en">FineStar</div>
-            <div class="cn">梵星科技</div>
+            <div class="en">FX</div>
+            <div class="cn">FX科技</div>
           </div>
         </div>
         <div class="desc">
-          梵星科技｜全球远程招聘<br/>
+          FX科技｜全球远程招聘<br/>
           以远程为默认的全球科技团队，业务覆盖 AI人工智能、游戏、区块链与内容社交平台。
         </div>
       </div>
@@ -22,7 +22,7 @@
         <div class="footer-link">全部在招岗位</div>
         <div class="footer-link">工作制度与薪酬</div>
         <div class="footer-link">团队优势</div>
-        <div class="footer-link">关于梵星</div>
+        <div class="footer-link">关于FX</div>
       </div>
 
       <!-- CONTACT 中间菜单2 -->
@@ -43,18 +43,18 @@
       </div>
 
       <!-- REMOTE FIRST 时区 -->
-      <div class="footer-col">
+      <!-- <div class="footer-col">
         <h4 class="footer-title">REMOTE FIRST</h4>
         <div class="footer-link">• LONDON GMT+0</div>
         <div class="footer-link">• LOS ANGELES GMT−8</div>
         <div class="footer-link">• TAIWAN GMT+8</div>
         <div class="footer-link">• ...</div>
-      </div>
+      </div> -->
     </div>
 
     <!-- 版权最底部 -->
     <div class="copyright">
-      © 2026 FineStar TECHNOLOGY · ALL RIGHTS RESERVED
+      © 2026 FX TECHNOLOGY · ALL RIGHTS RESERVED
       <span class="right-txt">REMOTE FIRST · LONDON / LOS ANGELES / TAIWAN</span>
     </div>
   </footer>

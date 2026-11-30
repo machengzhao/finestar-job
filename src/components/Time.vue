@@ -50,14 +50,8 @@
           <h3 class="card-title">办公地点</h3>
           <div class="card-en">LOCATIONS</div>
           <ul class="card-list">
-            <li>Remote — 全球远程优先!!</li>
-            <li>London 伦敦枢纽</li>
-            <li>Los Angeles 洛杉矶枢纽</li>
-            <li>Tokyo 东京枢纽</li>
-            <li>Seoul 首尔枢纽</li>
-            <li>Malaysia 马来枢纽</li>
-            <li>Taiwan 台湾枢纽</li>
-            <li>Shanghai 上海枢纽</li>
+            <li>Remote — 99%岗位远程办公 - 全球远程</li>
+            
           </ul>
         </div>
       </div>

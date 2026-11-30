@@ -1,7 +1,7 @@
 <template>
   <div class="banner">
-    <h1 class="en-title">FineStar</h1>
-    <div class="cn-title">梵星科技</div>
+    <h1 class="en-title">FX科技</h1>
+    <!-- <div class="cn-title">FX科技</div> -->
     <div class="sub-row">
       <span class="sub-text">GLOBAL REMOTE CAREERS</span>
       <span class="line-wrap">
@@ -20,7 +20,7 @@
         <h2 class="main-title">把分散在全球的光聚到一处</h2>
         <div class="en-subtitle">ONE TEAM, SEVEN TIME ZONES</div>
         <div class="desc-text">
-           FineStar 梵星科技是一家以远程协作为默认工作方式的科技集团。团队分布在英国、新加坡、美国、东京、马来、台湾、上海 八大枢纽，2000 余名成员在各自的时区推进同一套产品线：AI 应用、游戏研发、区块链基础设施与全球内容平台。
+           FX科技是一家以远程协作为默认工作方式的科技集团，总部位于新加坡,公司遍布全球，2000多员工，行业涉及 AI 应用、影视、社交直播、游戏研发、区块链基础设施等全球内容平台。
         </div>
         <div class="desc-text">
           我们不设打卡机器，也不用工位衡量产出。你在哪里工作不重要，你交付什么才重要。
@@ -33,7 +33,7 @@
             <div class="stat-label">全球在职员工</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">8</div>
+            <div class="stat-num">7</div>
             <div class="stat-label">洲际研发枢纽</div>
           </div>
           <div class="stat-item">
@@ -41,7 +41,7 @@
             <div class="stat-label">全时区协作接力</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">4</div>
+            <div class="stat-num">6</div>
             <div class="stat-label">核心业务板块</div>
           </div>
         </div>
