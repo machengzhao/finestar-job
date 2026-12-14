@@ -103,7 +103,7 @@
 }
 
 .section-header {
-  margin-bottom: 52px;
+  margin-bottom: 22px;
 }
 .top-en {
   font-size: 16px;
@@ -208,7 +208,7 @@
 @media (max-width: 768px) {
   .why-lumenix { padding: 50px 20px; padding-top: 10px;}
 
-  .section-header { margin-bottom: 32px; }
+  .section-header { margin-bottom: 12px; }
   .top-en { font-size: 13px; }
   .main-title { font-size: 20px; }
   .sub-en { font-size: 14px; letter-spacing: 2px; }

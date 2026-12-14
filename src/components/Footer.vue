@@ -54,8 +54,8 @@
 
     <!-- 版权最底部 -->
     <div class="copyright">
-      © 2026 FX TECHNOLOGY · ALL RIGHTS RESERVED
-      <span class="right-txt">REMOTE FIRST · LONDON / LOS ANGELES / TAIWAN</span>
+      © 2026-2028 FX TECHNOLOGY · ALL RIGHTS RESERVED
+      <!-- <span class="right-txt">REMOTE FIRST · LONDON / LOS ANGELES / TAIWAN</span> -->
     </div>
   </footer>
 </template>
@@ -67,7 +67,7 @@
 .page-footer {
   background-color: #0b0e18;
   width: 100%;
-  padding: 60px 40px 30px;
+  padding: 0px 40px 30px;
   color:#cbd5e1;
 }
 .footer-container {

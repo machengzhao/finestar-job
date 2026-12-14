@@ -9,7 +9,7 @@
         <span class="dot"></span>
       </span>
     </div>
-    <div class="tip-text">每月 15 日发薪 · USDT（TRC20）</div>
+    <div class="tip-text">每月 15 日发薪 · USDT </div>
   </div>
 
   <!-- 公司介绍 -->
@@ -105,9 +105,10 @@
   background-color: #0f1422;
   color: #fff;
   padding-bottom: 40px;
+  padding-top: 10px;
 }
 .en-title {
-  margin-top: 5rem!important;
+  margin-top: 1rem!important;
   font-size: 40px;
   font-weight: 700;
   color: #f0f2f8;
@@ -166,7 +167,7 @@
 .about-section {
   background-color: #0b0e1b;
   color: #ffffff;
-  padding: 80px 40px;
+  padding: 30px 40px;
 }
 .container {
   display: grid;

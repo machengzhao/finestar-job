@@ -40,7 +40,7 @@
           <div class="card-en">PAYROLL</div>
           <ul class="card-list">
             <li>每月 15日 准时发放，有时会提前发</li>
-            <li>结算币种 <span class="text-gold">USDT（TRC20）</span></li>
+            <li>结算币种 <span class="text-gold">USDT </span></li>
             <li>入职即明确薪资构成，无隐藏条款</li>
             <li class="red">无需实名入职，无需提供任何个人资料，无押金无需购买任何设备，入职TG办理</li>
           </ul>
@@ -63,7 +63,8 @@
 .working-terms {
   background-color: #0b0e1b;
   color: #ffffff;
-  padding: 80px 40px;
+  padding: 20px 40px;
+  padding-top: 0;
 }
 .container {
   max-width: 1700px;
@@ -71,7 +72,7 @@
 }
 
 .section-header {
-  margin-bottom: 52px;
+  margin-bottom: 12px;
 }
 .top-en {
   font-size: 16px;

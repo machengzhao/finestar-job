@@ -3,20 +3,20 @@
     <!-- 头部 -->
     <Header />
     <div class="con_box">
-      <!-- 关于我们 -->
-        <div id="AboutAs"></div><AboutAs class="about"/></div>
-      <!-- 工作制度 -->
-
-      <div id="Time"><Time/></div>
-      <!-- 团队优势 -->
-      <div id="Team">
-        <Team/> </div>
       <!-- 在招岗位 -->
       <div id="Jobs"> 
         <div class="container"> 
             <Jobs @filter-change="onFilterChange" />
         </div>
       </div>
+      <!-- 关于我们 -->
+        <div id="AboutAs"></div><AboutAs class="about"/></div>
+      <!-- 工作制度 -->
+      <div id="Time"><Time/></div>
+      <!-- 团队优势 -->
+      <div id="Team">
+        <Team/> </div>
+
  
       <!-- 联系我们 底部 -->
       <div id="Contact">
