@@ -7,6 +7,71 @@
       "title": "【交易产品经理】--交易所 薪资不限要求高！！",
       "jd":" 岗位职责：\n1、负责核心交易产品的规划设计和迭代，覆盖衍生品/保证金交易/合约类产品/CFD/事件合约等方向\n2、负责交易底层链路设计，包括账户/资产/订单/成交/持仓/资金费用/清结算对账/异常处理等模块\n3、参与创新型交易产品从 0 到 1 的研究与落地，负责产品规则/交易流程/报价机制/结算规则及后台能力设计\n4、协同上下游团队推动复杂交易产品需求完整闭环，在重点项目中承担产品牵头角色，负责目标拆解、优先级管理、跨团队协同和交付推进\n\n任职要求：\n1、本科及 7年以上经验，其中至少 3年以上核心交易产品/金融后端产品、交易系统产品或衍生品产品经验\n2、熟悉衍生品/保证金交易/合约类产品/CFD/期货/期权/外汇等一种或多种交易产品机制\n3、熟悉交易系统核心链路，能够理解账户/资产/订单/成交/持仓/清结算/对账之间的关系\n4、具备较强的金融后端产品设计能力，能够将复杂交易规则转化为清晰可落地的产品方案\n5、有核心交易产品从0到多、机制迭代系统重构或复杂项目落地经验优先\n6、具备较强的风控意识与业务结果意识和项目推进能力，能够通过数据分析问题复盘和团队协作持续优化产品方案\n7、有团队管理或产品模块负责人经验优先；有大型金融交易平台/券商/期货/外汇/CFD/量化交易/机构交易系统或金融科技平台经验优先\n\n亮点\n负责平台核心交易产品，直接参与关键业务链路建设\n可深度参与衍生品/CFD/事件合约等创新型交易产品设计\n适合希望在交易系统、金融后端和复杂产品机制方向持续发展的产品专家\n未来可结合个人能力和业务发展，承担更复杂的产品模块或小团队协作职责"
     },
+    
+    {
+  "publicId": "JOB-DA0B8EC60548",
+  "title": "高级 Flutter 前端开发工程师（视频方向）",
+  "jobCode": "JOB-DA0B8EC60548",
+  "salaryRaw": "30K-50K",
+  "location": "远程",
+  "level": "高级",
+  "category": "前端/移动端",
+  "sequence": "派驻",
+  "priority": "P1（中）",
+  "jd": "一、岗位职责\n1. 负责公司视频类产品的架构设计、核心功能开发及持续迭代，主要覆盖 Android 客户端及 iOS PWA（描述文件 Web Clip 桌面书签形式）。\n2. 负责 Flutter 跨平台技术方案设计与落地，推进业务模块化、组件化及多端代码复用，提升研发效率和项目可维护性。\n3. 负责视频播放器的选型、封装及深度优化，包括视频预加载、缓存策略、清晰度切换、倍速播放、断点续播、横竖屏切换等功能。\n4. 持续优化视频首帧加载速度、播放流畅度及弱网环境下的用户体验，解决黑屏、卡顿、加载失败、内存占用过高等问题。\n5. 负责 Flutter PWA 在 iOS Safari、WebKit 环境下的兼容性适配，优化页面加载速度、交互体验及播放稳定性。\n6. 负责 Android 端不同设备的兼容性优化。\n7. 深度使用 AI 编程工具辅助日常研发，提升需求交付、代码重构、问题排查及自动化测试效率。\n8. 主导技术难点攻关、代码评审及工程规范建设，对项目交付质量和线上稳定性负责。\n\n二、任职要求\n1. 5 年以上移动端或前端开发经验，3 年以上 Flutter 实际项目开发经验，具备独立负责中大型项目的能力。\n2. 精通 Dart、Flutter，深入理解 Flutter 渲染机制、事件机制、状态管理、异步编程及性能优化。\n3. 具备实际视频类产品开发经验，熟悉 HLS（M3U8）、MP4 等视频格式及播放流程，了解视频编解码、分片加载、缓存及 CDN 分发机制。\n4. 熟悉 iOS Safari、WebKit 的运行机制及视频播放限制，具备移动端 Web 兼容性问题的独立解决能力。\n5. 熟悉 Android 原生开发，掌握 Kotlin 或 Java，具备 Flutter 插件开发及原生播放器集成能力。\n6. 熟练使用 Cursor、Claude Code、Codex 等主流 AI 编程工具，具备 AI 辅助开发的实际项目经验，能够通过 AI 高效完成复杂功能开发、代码重构、疑难问题排查及测试，并具备独立审查和验证 AI 生成代码的能力。\n7. 具备良好的架构设计能力、业务理解能力及独立解决复杂问题的能力，能够适应快速迭代的研发节奏。\n\n三、加分项\n1. 有长视频、短视频或流媒体平台开发经验。\n2. 有 Flutter 商业项目从零搭建到上线运营的完整经验。\n3. 熟悉 ExoPlayer、HLS.js、FFmpeg 等音视频技术。\n4. 有视频秒开、智能预加载、多线路切换、弱网优化及播放质量监控经验。\n5. 有 Flutter Web 首屏加载、资源体积优化、浏览器缓存及版本更新策略优化经验。\n6. 深度实践 AI Coding，熟悉 Agent、MCP、Skills、项目上下文管理及自动化研发工作流。",
+  "headcount": "1",
+  "recruitingDetails": {
+    "headcount": "1",
+    "onboardedCount": "0",
+    "gapCount": "1"
+  },
+  "hiringUnitName": "北斗-蝴蝶效应",
+  "serviceUnit": "北斗-蝴蝶效应",
+  "departmentName": "技术部",
+  "requester": "周凌川@zhoulingchuan",
+  "resumeContact": "宋昭@songzhao2026",
+  "sourceSheet": "北斗-蝴蝶效应",
+  "requestDate": "2026-12-14",
+  "expectedOnboardDate": "2026-12-28",
+  "odc": "虞晚音@yuwanyin1101、尹歌@wio16872、林淼@linmiao22、曾巅@cengdian1、宋昭@songzhao2026",
+  "ssc": "主管慕青青@Qingqing_Mu（不负责）、昭甫@kapibala201、十一@sias188"
+}
+,
+{
+  "title": "前端工程师（Android+Flutter）--20-40k",
+  "jd": "岗位职责：\n一、技术交付与架构\n- 负责核心模块/复杂业务的设计与开发，对模块代码质量、性能、稳定性负责\n- 主导架构设计与技术选型（MVVM/MVI、Jetpack Compose、组件化、插件化、模块化），推动架构演进\n- 设计并维护公共基础库、SDK，对外提供稳定接入能力\n\n二、性能与质量\n- App 启动速度、内存、卡顿（FPS/ANR）、电量、包体积优化\n- 崩溃率、稳定性、兼容性治理（Crash、ANR、OOM、机型/系统适配）\n- 主导 Code Review，制定规范（代码、Git、CI/CD、单元测试），把控合入质量\n\n三、跨端 / 跨团队协作\n- 与产品、设计、后端、QA 对齐需求，参与需求评审、技术评审、排期\n- 与 iOS、前端协同制定多端一致的协议、埋点、跳转、加密规范\n- 对接运维/安全/合规：渠道打包、签名、加固、隐私合规（GDPR、个保法、应用市场审核）\n\n四、专项能力（按业务侧重）\n- 音视频：播放器、推流、解码、ExoPlayer/IJK 优化\n- 直播/IM：长连接、消息可靠性、未读/在线状态、SDK 接入治理\n- 支付/会员：聚合支付、风控、计费链路稳定性\n- 海外 / 多渠道：多渠道打包、多语言、海外合规、CDN\n- Hybrid / Flutter / RN：与原生桥接、性能与体验对齐\n\n五、团队与人才\n- 带领 1-N 名中初级开发，做技术指导、Code Review、面试招聘\n- 输出技术文档、组内分享、新人 onboarding\n- 复盘事故/线上问题，沉淀 SOP 与防再发机制\n\n六、线上保障\n- 主导发布流程：灰度、监控、回滚预案\n- 处理线上问题：根因定位、热修复（Tinker/Sophix）、应急响应\n- 数据驱动：埋点治理、漏斗分析、性能监控（如 Matrix/Firebase Performance）\n\n任职要求：\n1. 精通 Kotlin（主流）和 Java（基础必须扎实）。\n2. 深入理解 Android 系统机制：Binder、Handler、Looper、MessageQueue、内存管理（LeakCanary、MAT）、多线程（ThreadPool、Coroutine）、网络（OkHttp、Retrofit）。\n3. 熟练掌握 Android SDK 和框架：Jetpack（ViewModel、LiveData、Room、Navigation）、自定义 View、动画（Lottie、ConstraintLayout）、Material Design。\n4. 性能优化经验：启动优化、内存/电量/流量优化、卡顿监测（BlockCanary）、包体积瘦身、ANR/崩溃处理。\n5. 熟悉工具：Android Studio、Gradle、Git、Jenkins（CI/CD）、Fiddler/Charles 抓包、Profiler 调试。\n6. Flutter 跨平台技术经验。\n7. 计算机或软件工程开发专业毕业，具有一定的英文文档阅读能力。\n8. 加分项：AI 深度使用能力。",
+  "salaryRaw": "20-40k",
+  "category": "前端/移动端"
+},
+{
+  "publicId": "JOB-B3E086548840",
+  "title": "中高级全栈开发工程师",
+  "jobCode": "JOB-B3E086548840",
+  "salaryRaw": "20K-40K",
+  "location": "远程",
+  "level": "中高级",
+  "category": "全栈开发",
+  "sequence": "派驻",
+  "priority": "P1（中）",
+  "jd": "一、岗位职责\n1. 独立负责站点的前后端开发，包括前后台页面、活动落地页和 H5 等，从开发测试到上线部署独立完成。\n2. 负责站点的 SEO：设计站点结构、URL 规则、页面 TDK（标题、描述、关键词）、sitemap 和结构化数据，跟进收录和排名。\n3. 优化页面加载速度和移动端体验，包括首屏渲染、静态化、缓存和 CDN。\n4. 负责后端 API 和数据库设计，以及配套的管理后台。\n5. 负责站点的部署上线：写 Dockerfile，接入 CI/CD，配置 Nginx 和 Cloudflare。\n6. 用 Claude Code 这类 AI 编程工具完成日常开发，同时维护项目里给 AI 用的规则文档（AGENTS.md / CLAUDE.md）。\n\n二、任职要求（必须具备）\n1. 3 年以上全职开发经验。\n2. 熟练使用 Claude Code、Cursor、Codex 等 AI 编程工具，日常开发以 AI 协作为主，能给 AI 拆清任务、写清约束，并知道如何审查和验收 AI 写的代码。\n3. 后端：精通 PHP、Go、Python、Rust 中的一门，清楚它的运行模型（PHP-FPM 进程模型、Go 的 goroutine 和 context、Python 的 asyncio、Rust 的 async 和 Tokio），其余几门能读懂、能改；能设计读多写少的高并发接口，处理过缓存击穿、雪崩、接口幂等和限流。\n4. 前端：精通 Next.js，能根据页面类型选 SSR、SSG 还是 ISR，并说清楚为什么；有 Core Web Vitals（LCP、CLS、INP）的实际优化经验，能拿出优化前后的数据。\n5. PostgreSQL：懂索引原理和常用索引类型，会用 EXPLAIN ANALYZE 看执行计划，能解决深分页问题，做过大表在线改结构，了解 MVCC 和 VACUUM。\n6. Redis：能按场景选数据结构，比如计数、排行榜、去重；处理过热 key 和大 key 问题。\n7. 线上排障：能用 Nginx 日志、慢查询日志、性能分析工具定位问题；懂 CDN 的缓存键设计、命中率和回源，处理过刷量或恶意爬虫。\n\n三、加分项\n1. 做过有盈利的站点或应用，能讲清楚它的流量从哪来、靠什么赚钱、技术架构。\n2. 有 SEO 实战经验，做出过有可观自然流量的站点，熟悉 Google Search Console、百度站长平台等工具。\n3. 熟悉 Cloudflare（DNS、CDN、缓存规则、WAF）。\n4. 做过爬虫或数据采集系统。\n5. 做过大模型应用，比如 AI 内容生成。\n\n四、备注\n1. 如果有做过的作品（GitHub 地址或代码）或站点链接（有盈利或流量数据的话可一起附上）。\n2. 面试可能有实操环节：共享桌面，用你自己的 AI 编程工具现场完成一道站点开发题，约 30 分钟。请提前装好开发环境和 AI 工具。",
+  "headcount": "2",
+  "recruitingDetails": {
+    "headcount": "2",
+    "onboardedCount": "0",
+    "gapCount": "2"
+  },
+  "hiringUnitName": "北斗-蝴蝶效应",
+  "serviceUnit": "北斗-蝴蝶效应",
+  "departmentName": "效能部",
+  "requester": "薯条@mlik188",
+  "resumeContact": "宋昭@songzhao2026",
+  "sourceSheet": "北斗-蝴蝶效应",
+  "requestDate": "2026-12-15",
+  "expectedOnboardDate": "2026-12-28",
+  "odc": "虞晚音@yuwanyin1101、尹歌@wio16872、林淼@linmiao22、曾巅@cengdian1、宋昭@songzhao2026",
+  "ssc": "主管慕青青@Qingqing_Mu（不负责）、昭甫@kapibala201、十一@sias188"
+},
+
     {
       "publicId": "job_0035ed9a468cd006b8ae25e47d886fb1",
       "title": "中级运营专员",
@@ -2120,7 +2185,7 @@
     },
     {
       "publicId": "job_3ea5a5926fb2abed594feeeaed23b07c",
-      "title": "高级安全攻防工程师（管理经验优先）",
+      "title": "高级安全攻防工程师（管理经验优先）40-150k",
       "jd": "岗位职责\n\n一、红队实战与渗透攻击（核心）\n\n带队对公司全线业务（Web、APP、小程序、API、服务器、容器、多云环境）执行授权渗透测试与红队行动，以攻击者视角持续发现高危漏洞与利用链。\n主导年度红蓝对抗演练，设计攻击场景、投放载荷、绕过防御设备（WAF/EDR/HIDS），输出可量化的对抗结果。\n跟踪并复现业界最新攻击手法（0day、Nday、供应链攻击、云原生逃逸、AI相关攻击面），转化为内部攻击武器库与检测规则。\n\n二、攻防体系与团队建设\n规划公司攻防体系，组建并管理红队团队，建立攻击武器库、靶场环境、CTF训练体系。\n制定红队KPI（漏洞数量、漏洞等级、绕过成功率、驻留时长），持续提升团队实战能力。\n\n三、重大安全事件处置\n牵头重大事件的研判、指挥、止损、溯源反制与复盘，具备7×24小时响应能力。\n独立处置入侵、黑产攻击、API盗刷、业务薅羊毛、黑链、域名劫持、DNS污染、大流量DDoS、数据泄露、勒索攻击等场景。\n\n四、机制建设与跨团队协同\n建立授权测试流程、操作审计、漏洞分级（CVSS）、SLA修复机制与整改验收闭环。\n协调运维、研发、测试、CDN厂商、各BU技术负责人推动漏洞闭环。\n向CTO及管理层输出集团安全态势报告、重大风险预警与攻防整改建议。\n\n任职要求\n\n硬性门槛（必须满足）\n\n5年以上安全经验，其中至少3年红队/渗透测试/攻防对抗一线实战（纯合规、等保测评、SOC值班、被动防御背景不符合本岗位）。\n独立完成过10个以上大型目标的完整渗透项目（含Web/APP/内网横向/云环境）。\n熟练使用Burp Suite、Cobalt Strike、Metasploit、Nuclei、Xray、fscan、Impacket等主流攻防工具，有自研工具或武器化改造经验。\n精通OWASP Top 10、ATT&CK框架，能基于ATT&CK矩阵设计端到端攻击链。\n熟悉Web、API、APP、主机、容器（Docker/K8s逃逸）、云（AWS/阿里云/腾讯云）环境的攻击面与利用技术。\n具备真实入侵溯源案例：入侵排查、黑链清除、流量劫持溯源、DNS污染处置、DDoS对抗、数据泄露取证等至少3类的实战处置经验。\n熟悉Linux、Nginx、CDN、WAF、MongoDB、Redis、Kafka等组件的攻击面与绕过技术（不是\"知道怎么配\"，而是\"知道怎么打穿\"）。\n熟悉Go、Java、PHP中至少两种技术栈的代码审计，能独立审出RCE、反序列化、SSRF、SQL注入等高危漏洞。\n\n显著加分项（有其一者优先）\n\n参加过HW行动（担任红队队长 / 攻击队核心成员 / 蓝队指挥）。\n在知名攻防比赛（DEFCON、强网杯、天府杯、GeekPwn、XCTF）获奖或进入决赛。\n在CVE、CNVD、各大SRC（补天、漏洞盒子、字节/腾讯/阿里/美团SRC）有高危漏洞提交记录（简历请附编号或排名）。\n在知名安全会议（Blackhat、HITB、KCon、看雪SDC、XCon）做过议题分享。\n持有OSCP、OSEP、OSWE、CRTO、CISSP等国际认证。\n有大型互联网/游戏/直播/支付/电商等高对抗性业务的攻防经验。\n带过5人以上红队/安全团队",
       "location": "远程",
       "salaryRaw": "40k-150k",
